@@ -7,7 +7,7 @@ This is a simple Python command-line tool that uses Regular Expressions (Regex) 
 📧 Finds email addresses (works with dots, plus signs, subdomains, etc.)
 📱 Extracts phone numbers (international codes, parentheses, dashes, spaces — all good)
 📅 Detects dates in different styles (DD/MM/YYYY, MM-DD-YYYY, Jan 5, 2024, and more)
-🧹 Optionally cleans or normalises the results using re.sub()
+🧹 Optionally cleans or normalises the results using re.sub() if required like hiding phone numbers or nay personal details.
 📊 Prints everything in a clear, labelled format
 
 🛠️ The tech behind it
